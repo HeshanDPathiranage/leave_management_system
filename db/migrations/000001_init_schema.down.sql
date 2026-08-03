@@ -1,0 +1,7 @@
+-- Down Migration
+
+DROP TABLE IF EXISTS approval_history CASCADE;
+DROP TABLE IF EXISTS leave_requests CASCADE;
+DROP TABLE IF EXISTS leave_balances CASCADE;
+DROP TABLE IF EXISTS leave_types CASCADE;
+DROP TABLE IF EXISTS users CASCADE;
